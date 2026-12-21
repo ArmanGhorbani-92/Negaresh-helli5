@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b35">
+  <title>هاب امتیازات نگارش | دبیرستان دوره اول علامه حلی ۵</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="صفحه اصلی">
+      <div class="brand-mark" id="schoolLogo"><span>ح۵</span></div>
+      <div><strong id="schoolName">علامه حلی ۵</strong><small>هاب امتیازات نگارش</small></div>
+    </a>
+    <div class="top-actions">
+      <span class="year-chip" id="schoolYear">سال تحصیلی ۱۴۰۵–۱۴۰۶</span>
+      <button class="icon-button" id="themeToggle" title="تغییر تم" aria-label="تغییر تم">◐</button>
+      <button class="button button-outline" id="teacherLoginOpen">ورود معلم <span>↗</span></button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse-dot"></span> سامانه هوشمند امتیازدهی کلاس‌ها</div>
+        <h1>هر تلاش، یک <em>امتیاز</em>.<br>هر امتیاز، یک قدم جلوتر.</h1>
+        <p>امتیازهای نگارش را ببین، روند پیشرفت را دنبال کن و جایگاهت را در کلاس و مدرسه پیدا کن.</p>
+        <div class="hero-buttons">
+          <a href="#classes" class="button button-primary">مشاهده کلاس‌ها <span>↓</span></a>
+          <a href="#ranking" class="button button-ghost">دیدن رتبه‌بندی</a>
+        </div>
+        <div class="hero-note"><span class="mini-shield">✓</span> نمایش عمومی · مدیریت امتیاز فقط برای معلم</div>
+      </div>
+      <div class="hero-visual">
+        <div class="visual-glow"></div>
+        <div class="score-card floating-card">
+          <div class="score-card-top"><span>امتیازهای مدرسه</span><span class="status-live">● زنده</span></div>
+          <div class="score-big" id="heroTotal">—</div>
+          <div class="score-caption">مجموع امتیاز ثبت‌شده</div>
+          <div class="mini-bars"><i style="height:34%"></i><i style="height:48%"></i><i style="height:42%"></i><i style="height:68%"></i><i style="height:59%"></i><i style="height:88%"></i><i style="height:74%"></i><i style="height:100%"></i></div>
+          <div class="score-card-bottom"><span>۵ کلاس فعال</span><span class="trend">نمای کلی مدرسه ↗</span></div>
+        </div>
+        <div class="floating-tag tag-top"><span class="tag-icon">🎭</span><div><b>رقابت سالم</b><small>پیشرفت قدم‌به‌قدم</small></div></div>
+        <div class="floating-tag tag-bottom"><span class="tag-icon olive">♜</span><div><b>رتبه‌بندی زنده</b><small>کلاسی و مدرسه‌ای</small></div></div>
+      </div>
+    </section>
+
+    <section class="stats-grid" id="stats">
+      <article class="stat-tile"><div class="stat-icon blue">♧</div><div><small>تعداد کلاس‌ها</small><strong>۵</strong><span>۸۰۱ تا ۸۰۵</span></div></article>
+      <article class="stat-tile"><div class="stat-icon green">♙</div><div><small>دانش‌آموزان</small><strong id="studentCount">—</strong><span>در تمام کلاس‌ها</span></div></article>
+      <article class="stat-tile"><div class="stat-icon gold">✦</div><div><small>مجموع امتیازها</small><strong id="totalPoints">—</strong><span>جمع امتیازهای فعلی</span></div></article>
+      <article class="stat-tile"><div class="stat-icon violet">♛</div><div><small>نفر اول مدرسه</small><strong id="topStudent">—</strong><span id="topStudentClass">در انتظار داده‌ها</span></div></article>
+    </section>
+
+    <section class="section-block" id="classes">
+      <div class="section-heading"><div><span class="section-kicker">CLASS OVERVIEW</span><h2>کلاس‌های مدرسه</h2><p>کلاس را انتخاب کن تا فهرست و امتیازها را ببینی.</p></div><span class="heading-decoration">01 / 03</span></div>
+      <div class="class-grid" id="classCards">
+        <button class="class-card skeleton" data-class="801"><span>۸۰۱</span><small>در حال دریافت اطلاعات...</small></button>
+        <button class="class-card skeleton" data-class="802"><span>۸۰۲</span><small>در حال دریافت اطلاعات...</small></button>
+        <button class="class-card skeleton" data-class="803"><span>۸۰۳</span><small>در حال دریافت اطلاعات...</small></button>
+        <button class="class-card skeleton" data-class="804"><span>۸۰۴</span><small>در حال دریافت اطلاعات...</small></button>
+        <button class="class-card skeleton" data-class="805"><span>۸۰۵</span><small>در حال دریافت اطلاعات...</small></button>
+      </div>
+    </section>
+
+    <section class="section-block" id="studentPanel">
+      <div class="section-heading"><div><span class="section-kicker">STUDENT LOOKUP</span><h2>جست‌وجوی دانش‌آموز</h2><p>نام را وارد کن یا کلاس را انتخاب کن تا امتیاز و رتبه نمایش داده شود.</p></div><span class="heading-decoration">02 / 03</span></div>
+      <div class="search-panel">
+        <div class="search-controls">
+          <label class="searchbox"><span>⌕</span><input id="studentSearch" type="search" placeholder="نام دانش‌آموز را جست‌وجو کن..." autocomplete="off"><kbd>جست‌وجو</kbd></label>
+          <select id="classFilter" aria-label="انتخاب کلاس"><option value="all">همه کلاس‌ها</option><option value="801">کلاس ۸۰۱</option><option value="802">کلاس ۸۰۲</option><option value="803">کلاس ۸۰۳</option><option value="804">کلاس ۸۰۴</option><option value="805">کلاس ۸۰۵</option></select>
+        </div>
+        <div class="table-wrap"><table><thead><tr><th>رتبه</th><th>نام دانش‌آموز</th><th>کلاس</th><th>امتیاز</th><th>روند</th></tr></thead><tbody id="studentRows"><tr><td colspan="5" class="empty-state">در حال بارگذاری اطلاعات...</td></tr></tbody></table></div>
+        <div class="table-footer"><span id="resultCount">۰ دانش‌آموز</span><span>اطلاعات امتیازها به‌صورت زنده بارگذاری می‌شود</span></div>
+      </div>
+    </section>
+
+    <section class="section-block" id="ranking">
+      <div class="section-heading"><div><span class="section-kicker">LEADERBOARD</span><h2>تالار رتبه‌بندی</h2><p>برترین‌های مدرسه و رقابت در هر کلاس.</p></div><span class="heading-decoration">03 / 03</span></div>
+      <div class="ranking-tabs"><button class="tab active" data-rank="school">رتبه کل مدرسه</button><button class="tab" data-rank="class">رتبه کلاسی</button></div>
+      <div class="ranking-panel">
+        <div class="ranking-topline"><div><span class="ranking-crown">♛</span><div><b id="rankingTitle">برترین‌های مدرسه</b><small id="rankingSubtitle">جمع امتیاز از تمام کلاس‌ها</small></div></div><select id="rankingClass" hidden><option value="801">۸۰۱</option><option value="802">۸۰۲</option><option value="803">۸۰۳</option><option value="804">۸۰۴</option><option value="805">۸۰۵</option></select></div>
+        <div id="rankingList" class="ranking-list"><div class="empty-state">برای نمایش رتبه‌بندی، اطلاعات دانش‌آموزان را وارد SQL کن.</div></div>
+      </div>
+    </section>
+
+    <section class="teacher-area" id="teacherArea" hidden>
+      <div class="section-heading"><div><span class="section-kicker">TEACHER CONTROL CENTER</span><h2>پنل مدیریت معلم</h2><p>مدیریت امتیازها، ثبت سوابق و دریافت گزارش.</p></div><button class="button button-outline" id="logoutButton">خروج از حساب</button></div>
+      <div class="teacher-toolbar"><select id="teacherClass"><option value="801">کلاس ۸۰۱</option><option value="802">کلاس ۸۰۲</option><option value="803">کلاس ۸۰۳</option><option value="804">کلاس ۸۰۴</option><option value="805">کلاس ۸۰۵</option></select><label class="searchbox compact"><span>⌕</span><input id="teacherSearch" type="search" placeholder="جست‌وجوی دانش‌آموز"></label><button class="button button-primary" id="exportClass">خروجی Excel کلاس ↓</button><button class="button button-outline" id="exportHistory">خروجی تاریخچه ↓</button></div>
+      <div class="table-wrap"><table><thead><tr><th>دانش‌آموز</th><th>امتیاز فعلی</th><th>تغییر امتیاز</th><th>دلیل (اختیاری)</th><th>ثبت</th></tr></thead><tbody id="teacherRows"></tbody></table></div>
+      <div class="teacher-bottom"><span id="teacherStatus">مدیریت امتیازها</span><button class="button button-outline" id="refreshButton">به‌روزرسانی اطلاعات ↻</button></div>
+      <div class="history-card"><div class="section-heading small"><div><h3>آخرین تغییرات</h3><p>تاریخچه ثبت‌شده در دیتابیس</p></div></div><div id="historyRows" class="history-list">برای مشاهده تاریخچه وارد پنل معلم شوید.</div></div>
+    </section>
+  </main>
+
+  <footer><div class="footer-brand"><div class="brand-mark mini" id="footerLogo">ح۵</div><span id="footerSchool">علامه حلی ۵</span></div><span>هاب امتیازات نگارش · <span id="footerYear">۱۴۰۵–۱۴۰۶</span></span><span class="footer-lock">◈ دسترسی مدیریت محافظت‌شده</span></footer>
+
+  <div class="modal-backdrop" id="loginModal" hidden>
+    <div class="login-modal">
+      <button class="modal-close" id="loginClose" aria-label="بستن">×</button>
+      <div class="login-logo" id="loginLogo">ح۵</div><span class="section-kicker">TEACHER ACCESS</span>
+      <h2>خوش آمدید، معلم</h2><p>برای مدیریت امتیازات وارد حساب اختصاصی خود شوید.</p>
+      <form id="loginForm"><label>ایمیل یا نام کاربری حساب معلم<input id="loginEmail" type="email" placeholder="teacher@example.com" required autocomplete="username"></label><label>رمز عبور<input id="loginPassword" type="password" placeholder="رمز عبور" required autocomplete="current-password"></label><button class="button button-primary full" type="submit">ورود به پنل مدیریت <span>↗</span></button><div class="form-message" id="loginMessage"></div></form>
+      <div class="login-foot"><span>◈</span> این بخش فقط برای حساب‌های مجاز معلم است.</div>
+    </div>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
